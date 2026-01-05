@@ -1,0 +1,16 @@
+# Mayo Clinic Appointment Scheduling Optimization
+# Requirements for Python 3.7+
+
+# Core dependencies
+numpy>=1.19.0
+pandas>=1.1.0
+
+# Optimization solver
+gurobipy>=9.0.0
+
+# Excel file handling
+openpyxl>=3.0.0
+
+# Optional: Jupyter notebook support
+jupyter>=1.0.0
+notebook>=6.0.0
